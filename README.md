@@ -3,7 +3,7 @@
 Minimal reproduction for a Renovate bug in the `custom.jsonata` manager: when an update changes **both** `currentValue` and `currentDigest`, and the dependency name does not appear anywhere in the file, the update is silently dropped.
 
 - Renovate version tested: `45.16.2` (also reproduced on `45.14.1`)
-- Discussion: <!-- LINK -->
+- Discussion: https://github.com/renovatebot/renovate/discussions/48669
 
 ## Files
 
@@ -56,4 +56,4 @@ The `custom.jsonata` manager cannot provide a `replaceString`: it is not part of
 
 ## Link to the Renovate issue or Discussion
 
-<!-- LINK -->
+https://github.com/renovatebot/renovate/discussions/48669
