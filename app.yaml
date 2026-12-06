@@ -1,0 +1,5 @@
+spec:
+  version: "2026.2.3"
+  image:
+    # The digest is the build identity: JetBrains republishes the same tag on rebuilds.
+    digest: "sha256:4031b996bba10d51c67c5c8e61d31ec3c39d9ea49cd91510a9f8c9e5e26e5c7c"
